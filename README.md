@@ -1,12 +1,9 @@
 <!-- ===== HEADER BANNER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FFE9A8,50:F0B90B,100:FFD75E&height=200&section=header&text=Arjonilla%20Kaizen&fontSize=46&fontColor=1E2026&animation=fadeIn&fontAlignY=42&desc=Data%20Analyst%20and%20AI%20builder%20·%20Crypto%20and%20on-chain%20data&descAlignY=64&descSize=18&descColor=1E2026" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:FFE9A8,50:F0B90B,100:FFD75E&height=200&section=header&text=Kaizen&fontSize=46&fontColor=1E2026&animation=fadeIn&fontAlignY=42&desc=Data%20Analyst%20and%20AI%20builder%20·%20Crypto%20and%20on-chain%20data&descAlignY=64&descSize=18&descColor=1E2026" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/oliver-arjonilla/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:arjonilla@protonmail.com"><img src="https://img.shields.io/badge/Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/arjonillakaizen" target="_blank"><img src="https://img.shields.io/badge/@arjonillakaizen-000000?style=flat-square&logo=x&logoColor=white" alt="X personal" /></a>
   <a href="https://x.com/mrkaizenbnb" target="_blank"><img src="https://img.shields.io/badge/@MrKaizenBNB-1E2026?style=flat-square&logo=x&logoColor=F0B90B" alt="X volunteer" /></a>
   <img src="https://komarev.com/ghpvc/?username=kaizenbnb&label=views&color=F0B90B&style=flat-square" alt="profile views" />
 </p>
@@ -19,7 +16,7 @@
 
 <br>
 
-### Hi, I'm Oliver
+### Hi, I'm Kaizen
 
 I am a data analyst and builder with an engineering background. I started in industrial engineering and control systems, and I moved into data because that is where I get to solve real problems. I work with SQL and Python to make sense of messy data, and I build agentic AI tools and web apps on top of it.
 
