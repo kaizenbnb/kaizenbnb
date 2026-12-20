@@ -42,44 +42,38 @@ Industrial / SCADA → Hands on with Siemens and Schneider Electric, PLC program
 
 <br>
 
-### Featured project
-
-**[Crypto Market Intelligence](https://github.com/kaizenbnb/crypto-market-intelligence)**
-
-A reproducible SQL and Python project that uses public Binance market data to detect volatility regimes, abnormal volume, trading session patterns and a market health score across major crypto pairs. It is built the way a real analytics task would be: raw data in, clean schema, analytical SQL, clear charts and a short report a non technical reader can follow.
-
-`Stack: SQL · DuckDB · Python · pandas · matplotlib · Jupyter`
-
-<br>
-
-### Things I have built
+### Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>The Binance Index</h4>
-      A live index that measures Binance against other exchanges, chains and traditional finance. I built the ingestion layer, the metrics and the web app.<br>
-      <a href="https://github.com/kaizenbnb/goat-vs-everyone-crons">Ingestion service →</a>
+      <h4><a href="https://github.com/kaizenbnb/BNB-Agent-Marketplace">KaizenScope</a></h4>
+      A marketplace for DeFi agents you can verify before you sign. The agent proposes a bounded plan, the buyer's own wallet executes it, and payment is only captured after the result is checked on chain. Four strategies (Venus, PancakeSwap V2/V3) with settled receipts on BSC Testnet.<br><br>
+      <code>Next.js · TypeScript · BNB Chain · ERC-8004 · x402</code><br>
+      <a href="https://bnb-agent-marketplace.vercel.app">Live demo →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>JAGER-AI</h4>
-      An agentic AI assistant that researches on-chain and market data and returns clean, structured answers.<br>
-      <a href="https://github.com/kaizenbnb/JAGER-AI">View project →</a>
+      <h4><a href="https://github.com/kaizenbnb/crypto-market-intelligence">Crypto Market Intelligence</a></h4>
+      A reproducible SQL and Python project on public Binance data: volatility regimes, abnormal volume, session patterns and a market health score. Raw data in, clean schema, analytical SQL, charts refreshed weekly by a scheduled workflow.<br><br>
+      <code>SQL · DuckDB · Python · pandas · GitHub Actions</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Angel-TAX</h4>
-      An open source tool for crypto taxation in Spain, built with privacy in mind. Models transaction data into clear tax reports.<br>
-      <a href="https://github.com/kaizenbnb/Angel-TAX">View project →</a>
+      <h4><a href="https://github.com/kaizenbnb/Angel-TAX">Angel Tax</a></h4>
+      Open source crypto tax tool for Spain. Runs 100% in the browser, so no transaction data ever leaves your machine.<br><br>
+      <code>JavaScript · CSV parsing · FIFO</code><br>
+      <a href="https://kaizenbnb.github.io/Angel-TAX">Live app →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Whale Intel</h4>
-      On-chain intelligence that tracks large wallet movements and turns them into market signals.<br>
-      <i>Private while in progress.</i>
+      <h4><a href="https://github.com/kaizenbnb/JAGER-AI">JAGER AI</a></h4>
+      An agentic assistant for the Binance ecosystem with four specialised tools for market, risk, threat and opportunity analysis on public data.<br><br>
+      <code>Python · LLM tool calling · Binance public API</code>
     </td>
   </tr>
 </table>
+
+<sub>Also building, private for now: an industrial operations hub for water utility reporting, an on-chain whale tracker and a live Binance benchmark index.</sub>
 
 <br>
 
